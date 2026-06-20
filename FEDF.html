@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Manju</title>
+        <style>
+            body {
+                text-align: center;
+                font-family: Arial;
+                margin: 5px;
+            }
+            button {
+                padding: 16px;
+                font-size: 14px;
+                margin: 10px;
+            }
+
+        </style>
+        </head>
+        <body>
+            <h1>Manju Bhargavi</h1>
+            <div id="ask">3</div>
+            <button onclick="increment()">Increment</button>
+            <button onclick="decrement()">Decrement</button>
+            <script>
+                let ask = 0;
+                function increment() {
+                    ask++;
+                    document.getElementById("ask").innerText = ask;
+                }
+                function decrement() {
+                    ask--;
+                    document.getElementById("ask").innerText = ask;
+                }
+            </script>
+        </body>
+</html>
